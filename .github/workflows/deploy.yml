@@ -4,11 +4,15 @@ on:
   push:
     branches:
       - main  # Change to "master" if that's your default branch
-    workflow_dispatch:
+  workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      SSH_HOST: ${{ secrets.SSH_HOST }}
+      SSH_USER: ${{ secrets.SSH_USER }}
+      SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
 
     steps:
       - name: Checkout repo
@@ -22,3 +26,19 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./        # Deploys from repo root
           server-dir: /stratusg.com/public_html/
+
+      # SiteGround's Dynamic Cache serves stale HTML after an FTP deploy.
+      # Purge it over SSH. Skipped until SSH_HOST, SSH_USER, and SSH_PRIVATE_KEY secrets exist.
+      - name: Purge SiteGround dynamic cache
+        if: env.SSH_HOST != '' && env.SSH_USER != '' && env.SSH_PRIVATE_KEY != ''
+        continue-on-error: true  # a purge failure should not mark a finished deploy as failed
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -p 18765 "$SSH_HOST" >> ~/.ssh/known_hosts
+          ssh -p 18765 -i ~/.ssh/id_ed25519 "$SSH_USER@$SSH_HOST" \
+            "site-tools-client domain-all update id=stratusg.com flush_cache=1 path='/(.*)'" \
+            | tee purge.out
+          grep -q 'msg=OK' purge.out || { echo "::warning::Cache purge did not confirm"; exit 1; }
+          rm -f ~/.ssh/id_ed25519
