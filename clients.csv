@@ -1,67 +1,67 @@
-Name,Industry
-Abbott Labs,Life Sciences
-Adaptive Biotechnologies,Life Sciences
-AGC Biologics,Life Sciences
-Alder Biopharmaceuticals,Life Sciences
-Allergan Inc.,Life Sciences
-Amgen,Life Sciences
-Aptevo Therapeutics,Life Sciences
-Avid Bioservices,Life Sciences
-Bluebird Bio,Life Sciences
-Blue Earth Diagnostics,Life Sciences
-Bristol-Myers Squibb,Life Sciences
-Cell Therapeutics,Life Sciences
-Corcept Therapeutics,Life Sciences
-Dendreon,Life Sciences
-ICOS Corporation,Life Sciences
-Immunex,Life Sciences
-Inventprise,Life Sciences
-Iovance Biotherapeutics,Life Sciences
-Juno Therapeutics,Life Sciences
-Lumen Bioscience,Life Sciences
-Nanostring,Life Sciences
-Novo Nordisk,Life Sciences
-OncoGenex,Life Sciences
-Outlook Therapeutics,Life Sciences
-Pfizer,Life Sciences
-Roche,Life Sciences
-Sanofi/Genzyme,Life Sciences
-Seattle Genetics,Life Sciences
-Sierra Oncology,Life Sciences
-ZymoGenetics,Life Sciences
-AmerisourceBergen,Healthcare
-Cardinal Health,Healthcare
-Group Health,Healthcare
-McKesson,Healthcare
-Ogden Clinic,Healthcare
-Seattle Children's Hospital,Healthcare
-Tacoma Eye Surgeons,Healthcare
-EKOS,Medical Devices
-Magnolia Medical Technologies,Medical Devices
-Precision Image Analysis,Medical Devices
-SafKan Health,Medical Devices
-University of Washington,Medical Devices
-Attachmate,Technology & IT
-Cognate Bioservices,Technology & IT
-iSpot.tv,Technology & IT
-Koverse Technologies,Technology & IT
-Pavia Systems,Technology & IT
-Qumulo,Technology & IT
-Sigma Systems,Technology & IT
-Versive,Technology & IT
-Vineti,Technology & IT
-WuXi,Technology & IT
-Apex Learning,Non-Profit & Government
-Bloodworks,Non-Profit & Government
-Life Science Washington,Non-Profit & Government
-State of Washington,Non-Profit & Government
-The First Tee,Non-Profit & Government
-WA State OSPI,Non-Profit & Government
-Washington Research Foundation,Non-Profit & Government
-Avalara,Other Industries
-Boeing,Other Industries
-Delta Dental,Other Industries
-Mutual of Enumclaw,Other Industries
-Rick Steves' Europe,Other Industries
-Starbucks,Other Industries
-Limeade,Other Industries
+Name,Industry,Logo
+Abbott Labs,Life Sciences,abbott-labs.png
+Adaptive Biotechnologies,Life Sciences,adaptive-biotechnologies.png
+AGC Biologics,Life Sciences,agc-biologics-logo-md.png
+Alder Biopharmaceuticals,Life Sciences,alder-2c-logo.png
+Allergan Inc.,Life Sciences,allergan-inc.png
+Amgen,Life Sciences,amgen.png
+Aptevo Therapeutics,Life Sciences,aptevo-logo.png
+Avid Bioservices,Life Sciences,avid-bioservices.png
+Bluebird Bio,Life Sciences,bluebird-bio.png
+Blue Earth Diagnostics,Life Sciences,blue-earth-diagnostics.png
+Bristol-Myers Squibb,Life Sciences,bristol-myers-squibb.png
+Cell Therapeutics,Life Sciences,cell-therapeutics.png
+Corcept Therapeutics,Life Sciences,corcept.png
+Dendreon,Life Sciences,dendreon.png
+ICOS Corporation,Life Sciences,icos-corporation.png
+Immunex,Life Sciences,immunex.png
+Inventprise,Life Sciences,inventprise.png
+Iovance Biotherapeutics,Life Sciences,iovance-biotherapeutics.png
+Juno Therapeutics,Life Sciences,juno-therapeutics.png
+Lumen Bioscience,Life Sciences,lumen-bioscience.png
+Nanostring,Life Sciences,nanostring.png
+Novo Nordisk,Life Sciences,novo.png
+OncoGenex,Life Sciences,onco-genex.png
+Outlook Therapeutics,Life Sciences,outlook-therapeutics.png
+Pfizer,Life Sciences,pfizer.png
+Roche,Life Sciences,roche.png
+Sanofi/Genzyme,Life Sciences,sanofi-genzyme.png
+Seattle Genetics,Life Sciences,seattle-genetics.png
+Sierra Oncology,Life Sciences,sierra-oncology.png
+ZymoGenetics,Life Sciences,zymogenetics.png
+AmerisourceBergen,Healthcare,amerisourcebergen.png
+Cardinal Health,Healthcare,cardinal-health.png
+Group Health,Healthcare,group-health.png
+McKesson,Healthcare,mckesson.png
+Ogden Clinic,Healthcare,ogden-clinic.png
+Seattle Children's Hospital,Healthcare,seattle-children-s-hospital.png
+Tacoma Eye Surgeons,Healthcare,tacoma-eye-surgeons.png
+EKOS,Medical Devices,ekos.png
+Magnolia Medical Technologies,Medical Devices,magnolia.png
+Precision Image Analysis,Medical Devices,pia.png
+SafKan Health,Medical Devices,safkan-health.png
+University of Washington,Medical Devices,university-of-washington.png
+Attachmate,Technology & IT,attachmate.png
+Cognate Bioservices,Technology & IT,cognate.jpg
+iSpot.tv,Technology & IT,ispot-tv.png
+Koverse Technologies,Technology & IT,koverse.png
+Pavia Systems,Technology & IT,pavia.png
+Qumulo,Technology & IT,qumulo.png
+Sigma Systems,Technology & IT,sigma-systems.png
+Versive,Technology & IT,versive.png
+Vineti,Technology & IT,vineti.png
+WuXi,Technology & IT,wuxi.png
+Apex Learning,Non-Profit & Government,apex-learning.png
+Bloodworks,Non-Profit & Government,bloodworks.png
+Life Science Washington,Non-Profit & Government,life-science-washington.png
+State of Washington,Non-Profit & Government,state-of-washington.png
+The First Tee,Non-Profit & Government,the-first-tee.png
+WA State OSPI,Non-Profit & Government,wa-state-ospi.png
+Washington Research Foundation,Non-Profit & Government,washington-research-foundation.png
+Avalara,Other Industries,avalara.png
+Boeing,Other Industries,boeing.png
+Delta Dental,Other Industries,delta-dental.png
+Mutual of Enumclaw,Other Industries,mutual-of-enumclaw.png
+Rick Steves' Europe,Other Industries,rick-steves-europe.png
+Starbucks,Other Industries,starbucks.png
+Limeade,Other Industries,limeade.png

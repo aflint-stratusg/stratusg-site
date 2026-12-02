@@ -48,8 +48,8 @@
 <!-- Google reCAPTCHA -->
 <script src="https://www.google.com/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit" async defer></script>
 
-<link rel="stylesheet" href="./base.css">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./base.css?v=20261202">
+<link rel="stylesheet" href="./style.css?v=20261202">
 
 <!-- Ensure all content is visible to search engine crawlers without JS -->
 <noscript>
@@ -1206,10 +1206,9 @@ document.addEventListener('keydown', function(e) {
       const lines = csv.trim().split('\n');
       // Skip header row
       const clients = lines.slice(1).map(line => {
-        // Handle commas inside quoted fields
-        const match = line.match(/^"?([^"]*?)"?,"?([^"]*?)"?$/);
-        if (!match) return null;
-        return { name: match[1].trim(), industry: match[2].trim() };
+        const f = line.trim().split(',');
+        if (f.length < 2) return null;
+        return { name: f[0].trim(), industry: f[1].trim(), logo: (f[2] || '').trim() };
       }).filter(Boolean);
 
       // Group by industry, preserving CSV order for industries
@@ -1220,15 +1219,18 @@ document.addEventListener('keydown', function(e) {
           groups[c.industry] = [];
           industries.push(c.industry);
         }
-        groups[c.industry].push(c.name);
+        groups[c.industry].push(c);
       });
 
       // Render
       container.innerHTML = industries.map(industry => `
         <div class="clients-category">
           <h3 class="clients-category__title">${industry}</h3>
+          <div class="clients-list clients-list--logos">
+            ${groups[industry].filter(c => c.logo).map(c => `<div class="client-logo"><img src="./assets/logos/${c.logo}" alt="${c.name.replace(/"/g, '&quot;')}" title="${c.name.replace(/"/g, '&quot;')}" loading="lazy"></div>`).join('')}
+          </div>
           <div class="clients-list">
-            ${groups[industry].map(name => `<span class="client-tag">${name}</span>`).join('')}
+            ${groups[industry].filter(c => !c.logo).map(c => `<span class="client-tag">${c.name}</span>`).join('')}
           </div>
         </div>
       `).join('');
